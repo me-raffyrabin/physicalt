@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-i18n-doc-title="meta.services.title">Behandelingen — Kern Fysiotherapie</title>
+<meta name="description" data-i18n-content="meta.services.desc" content="Ons volledige behandelaanbod.">
+<meta name="theme-color" content="#14615C">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='19' fill='%2314615C'/%3E%3Cg stroke='white' stroke-width='2.6' stroke-linecap='round' fill='none'%3E%3Cpath d='M15 11v18'/%3E%3Cpath d='M15 20c6 0 9-3 9-6.5'/%3E%3Cpath d='M15 20c6 0 11 3.5 11 9'/%3E%3C/g%3E%3C/svg%3E">
+</head>
+<body>
+
+<a class="skip-link" href="#main" data-i18n="nav.home">Home</a>
+
+<!-- ===================== HEADER ===================== -->
+<header class="header" data-header>
+  <div class="container header__inner">
+    <a class="brand" href="index.html">
+      <svg class="brand__mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <circle cx="20" cy="20" r="18.5" stroke="currentColor" stroke-width="1.4" opacity=".3"/>
+        <g stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+          <path d="M15 11v18"/><path d="M15 20c6 0 9-3 9-6.5"/><path d="M15 20c6 0 11 3.5 11 9"/>
+        </g>
+      </svg>
+      <span class="brand__text">
+        <span class="brand__name">Kern Fysiotherapie</span>
+        <span class="brand__sub" data-i18n="brand.sub">Fysiotherapie Amsterdam</span>
+      </span>
+    </a>
+
+    <nav class="nav" data-i18n-aria-label="nav.aria" aria-label="Hoofdnavigatie">
+      <a class="nav__link" href="index.html"    data-nav-link data-i18n="nav.home">Home</a>
+      <a class="nav__link" href="services.html" data-nav-link data-i18n="nav.services">Behandelingen</a>
+      <a class="nav__link" href="about.html"    data-nav-link data-i18n="nav.about">Over ons</a>
+      <a class="nav__link" href="rates.html"    data-nav-link data-i18n="nav.rates">Tarieven</a>
+      <a class="nav__link" href="contact.html"  data-nav-link data-i18n="nav.contact">Contact</a>
+    </nav>
+
+    <div class="header__actions">
+      <div class="lang" data-lang>
+        <button class="lang__toggle" type="button" data-lang-toggle aria-expanded="false" aria-haspopup="listbox"
+                data-i18n-aria-label="lang.label" aria-label="Taal kiezen">
+          <svg class="globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/><path d="M2 12h20"/>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+          </svg>
+          <span class="lang__code" data-lang-code>NL</span>
+          <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="lang__menu" data-lang-menu role="listbox" data-i18n-aria-label="lang.heading" aria-label="Taal"></div>
+      </div>
+
+      <a class="btn btn--sm header__cta" href="contact.html" data-i18n="nav.book">Afspraak maken</a>
+
+      <button class="burger" type="button" data-drawer-open aria-expanded="false" aria-controls="drawer"
+              data-i18n-aria-label="nav.open" aria-label="Menu openen">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ===================== MOBILE DRAWER ===================== -->
+<div class="drawer" id="drawer" data-drawer aria-hidden="true">
+  <div class="container drawer__top">
+    <a class="brand" href="index.html">
+      <svg class="brand__mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <circle cx="20" cy="20" r="18.5" stroke="currentColor" stroke-width="1.4" opacity=".3"/>
+        <g stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+          <path d="M15 11v18"/><path d="M15 20c6 0 9-3 9-6.5"/><path d="M15 20c6 0 11 3.5 11 9"/>
+        </g>
+      </svg>
+      <span class="brand__text"><span class="brand__name">Kern Fysiotherapie</span></span>
+    </a>
+    <button class="burger" type="button" data-drawer-close data-i18n-aria-label="nav.close" aria-label="Menu sluiten">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
+  <div class="container drawer__body">
+    <nav data-i18n-aria-label="nav.aria" aria-label="Hoofdnavigatie">
+      <a class="drawer__link" href="index.html"    data-i18n="nav.home">Home</a>
+      <a class="drawer__link" href="services.html" data-i18n="nav.services">Behandelingen</a>
+      <a class="drawer__link" href="about.html"    data-i18n="nav.about">Over ons</a>
+      <a class="drawer__link" href="rates.html"    data-i18n="nav.rates">Tarieven</a>
+      <a class="drawer__link" href="contact.html"  data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="drawer__foot">
+      <a class="btn btn--block" href="contact.html" data-i18n="nav.book">Afspraak maken</a>
+      <div class="drawer__contact">
+        <a href="tel:+31201234567">+31 20 123 4567</a>
+        <a href="mailto:info@kernfysio.nl">info@kernfysio.nl</a>
+        <span>Prinsengracht 412, 1016 JC Amsterdam</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<main id="main">
+
+  <!-- ===================== PAGE HERO ===================== -->
+  <section class="page-hero">
+    <div class="container page-hero__inner">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html" data-i18n="common.home">Home</a>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+        <span data-i18n="nav.services">Behandelingen</span>
+      </nav>
+      <h1 class="h1" data-i18n="srv.hero.title">Behandelingen</h1>
+      <p class="lead" data-i18n="srv.hero.text">Wij werken volgens de laatste richtlijnen van het KNGF.</p>
+    </div>
+  </section>
+
+  <!-- ===================== TREATMENT DETAIL ===================== -->
+  <section class="section">
+    <div class="container stack-lg">
+
+      <div class="head reveal stack-sm">
+        <span class="eyebrow" data-i18n="srv.list.eyebrow">Ons aanbod</span>
+        <h2 class="h2" data-i18n="srv.list.title">Zes specialismen onder één dak</h2>
+        <p class="lead" data-i18n="srv.list.text">Weet u niet zeker welke behandeling bij uw klacht past?</p>
+      </div>
+
+      <!-- 1 -->
+      <div class="split reveal" id="manual" style="scroll-margin-top:110px">
+        <div class="split__media">
+          <img loading="lazy" width="900" height="720"
+               src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?auto=format&fit=crop&w=900&h=720&q=80"
+               data-i18n-alt="svc.1.alt" alt="Handen van een therapeut tijdens een manuele behandeling">
+        </div>
+        <div class="stack">
+          <h3 class="h2" data-i18n="svc.1.title">Manuele therapie</h3>
+          <p class="lead" data-i18n="srv.1.long">Bij manuele therapie beoordelen we hoe uw gewrichten bewegen.</p>
+          <div class="chips">
+            <span class="chip" data-i18n="srv.1.t1">Nek &amp; hoofdpijn</span>
+            <span class="chip" data-i18n="srv.1.t2">Lage rug</span>
+            <span class="chip" data-i18n="srv.1.t3">Schouder</span>
+          </div>
+          <a class="link-arrow" href="contact.html">
+            <span data-i18n="cta.primary">Afspraak maken</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- 2 -->
+      <div class="split split--reverse reveal" id="rehab" style="scroll-margin-top:110px">
+        <div class="split__media">
+          <img loading="lazy" width="900" height="720"
+               src="https://images.unsplash.com/photo-1538805060514-97d9cc17730c?auto=format&fit=crop&w=900&h=720&q=80"
+               data-i18n-alt="svc.2.alt" alt="Cliënt traint op een trap tijdens revalidatie">
+        </div>
+        <div class="stack">
+          <h3 class="h2" data-i18n="svc.2.title">Fysiotherapie &amp; revalidatie</h3>
+          <p class="lead" data-i18n="srv.2.long">Na een operatie of langdurige overbelasting begeleiden we u stap voor stap.</p>
+          <div class="chips">
+            <span class="chip" data-i18n="srv.2.t1">Na operatie</span>
+            <span class="chip" data-i18n="srv.2.t2">Knie &amp; heup</span>
+            <span class="chip" data-i18n="srv.2.t3">Werkhervatting</span>
+          </div>
+          <a class="link-arrow" href="contact.html">
+            <span data-i18n="cta.primary">Afspraak maken</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- 3 -->
+      <div class="split reveal" id="sports" style="scroll-margin-top:110px">
+        <div class="split__media">
+          <img loading="lazy" width="900" height="720"
+               src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&h=720&q=80"
+               data-i18n-alt="svc.3.alt" alt="Sporter tilt een halterstang tijdens krachttraining">
+        </div>
+        <div class="stack">
+          <h3 class="h2" data-i18n="svc.3.title">Sportfysiotherapie</h3>
+          <p class="lead" data-i18n="srv.3.long">Sportfysiotherapie draait om meer dan de blessure zelf.</p>
+          <div class="chips">
+            <span class="chip" data-i18n="srv.3.t1">Loopanalyse</span>
+            <span class="chip" data-i18n="srv.3.t2">Krachttesten</span>
+            <span class="chip" data-i18n="srv.3.t3">Return to play</span>
+          </div>
+          <a class="link-arrow" href="contact.html">
+            <span data-i18n="cta.primary">Afspraak maken</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- 4 -->
+      <div class="split split--reverse reveal" id="needling" style="scroll-margin-top:110px">
+        <div class="split__media">
+          <img loading="lazy" width="900" height="720"
+               src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=900&h=720&q=80"
+               data-i18n-alt="svc.4.alt" alt="Stethoscoop op een bureau naast een laptop in de praktijk">
+        </div>
+        <div class="stack">
+          <h3 class="h2" data-i18n="svc.4.title">Dry needling</h3>
+          <p class="lead" data-i18n="srv.4.long">Met een zeer dunne naald prikken we gericht in een verkrampte spierbundel.</p>
+          <div class="chips">
+            <span class="chip" data-i18n="srv.4.t1">Triggerpoints</span>
+            <span class="chip" data-i18n="srv.4.t2">Spierspanning</span>
+            <span class="chip" data-i18n="srv.4.t3">Snel effect</span>
+          </div>
+          <a class="link-arrow" href="contact.html">
+            <span data-i18n="cta.primary">Afspraak maken</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- 5 -->
+      <div class="split reveal" id="fitness" style="scroll-margin-top:110px">
+        <div class="split__media">
+          <img loading="lazy" width="900" height="720"
+               src="https://images.unsplash.com/photo-1594737625785-a6cbdabd333c?auto=format&fit=crop&w=900&h=720&q=80"
+               data-i18n-alt="svc.5.alt" alt="Cliënt doet krachtoefeningen met gewichten">
+        </div>
+        <div class="stack">
+          <h3 class="h2" data-i18n="svc.5.title">Medische fitness</h3>
+          <p class="lead" data-i18n="srv.5.long">In onze oefenzaal traint u onder begeleiding in kleine groepen.</p>
+          <div class="chips">
+            <span class="chip" data-i18n="srv.5.t1">Kleine groepen</span>
+            <span class="chip" data-i18n="srv.5.t2">Persoonlijk schema</span>
+            <span class="chip" data-i18n="srv.5.t3">Meting per 6 weken</span>
+          </div>
+          <a class="link-arrow" href="contact.html">
+            <span data-i18n="cta.primary">Afspraak maken</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- 6 -->
+      <div class="split split--reverse reveal" id="massage" style="scroll-margin-top:110px">
+        <div class="split__media">
+          <img loading="lazy" width="900" height="720"
+               src="https://images.unsplash.com/photo-1591343395902-1adcb454c4e2?auto=format&fit=crop&w=900&h=720&q=80"
+               data-i18n-alt="svc.6.alt" alt="Ontspannende massagebehandeling">
+        </div>
+        <div class="stack">
+          <h3 class="h2" data-i18n="svc.6.title">Massage &amp; herstel</h3>
+          <p class="lead" data-i18n="srv.6.long">Een gerichte sport- of ontspanningsmassage verlaagt de spierspanning.</p>
+          <div class="chips">
+            <span class="chip" data-i18n="srv.6.t1">Sportmassage</span>
+            <span class="chip" data-i18n="srv.6.t2">Ontspanning</span>
+            <span class="chip" data-i18n="srv.6.t3">Herstel</span>
+          </div>
+          <a class="link-arrow" href="contact.html">
+            <span data-i18n="cta.primary">Afspraak maken</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== CONDITIONS ===================== -->
+  <section class="section section--sand">
+    <div class="container stack-lg">
+      <div class="head reveal stack-sm">
+        <span class="eyebrow" data-i18n="srv.cond.eyebrow">Klachten</span>
+        <h2 class="h2" data-i18n="srv.cond.title">Waarmee kunnen wij u helpen?</h2>
+        <p class="lead" data-i18n="srv.cond.text">Een greep uit de klachten die wij dagelijks behandelen.</p>
+      </div>
+      <div class="chips reveal">
+        <span class="chip" data-i18n="cond.1">Lage rugpijn</span>
+        <span class="chip" data-i18n="cond.2">Nekklachten</span>
+        <span class="chip" data-i18n="cond.3">Hoofdpijn</span>
+        <span class="chip" data-i18n="cond.4">Schouderimpingement</span>
+        <span class="chip" data-i18n="cond.5">Tenniselleboog</span>
+        <span class="chip" data-i18n="cond.6">Hernia</span>
+        <span class="chip" data-i18n="cond.7">Knieklachten</span>
+        <span class="chip" data-i18n="cond.8">Enkelverstuiking</span>
+        <span class="chip" data-i18n="cond.9">Hielspoor</span>
+        <span class="chip" data-i18n="cond.10">Hamstringblessure</span>
+        <span class="chip" data-i18n="cond.11">Artrose</span>
+        <span class="chip" data-i18n="cond.12">Klachten na een operatie</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FAQ ===================== -->
+  <section class="section section--surface">
+    <div class="container stack-lg">
+      <div class="head reveal stack-sm">
+        <span class="eyebrow" data-i18n="srv.faq.eyebrow">Veelgestelde vragen</span>
+        <h2 class="h2" data-i18n="srv.faq.title">Goed om te weten</h2>
+      </div>
+
+      <div class="accordion reveal" data-accordion>
+        <div class="acc">
+          <button class="acc__btn" type="button" data-acc-btn aria-expanded="true" aria-controls="a1">
+            <span data-i18n="faq.q1">Heb ik een verwijzing van mijn huisarts nodig?</span>
+            <span class="acc__icon" aria-hidden="true"></span>
+          </button>
+          <div class="acc__panel" id="a1"><div><p data-i18n="faq.a1">Nee, fysiotherapie is direct toegankelijk.</p></div></div>
+        </div>
+        <div class="acc">
+          <button class="acc__btn" type="button" data-acc-btn aria-expanded="false" aria-controls="a2">
+            <span data-i18n="faq.q2">Hoeveel behandelingen heb ik nodig?</span>
+            <span class="acc__icon" aria-hidden="true"></span>
+          </button>
+          <div class="acc__panel" id="a2"><div><p data-i18n="faq.a2">Dat verschilt per klacht.</p></div></div>
+        </div>
+        <div class="acc">
+          <button class="acc__btn" type="button" data-acc-btn aria-expanded="false" aria-controls="a3">
+            <span data-i18n="faq.q3">Wordt de behandeling vergoed?</span>
+            <span class="acc__icon" aria-hidden="true"></span>
+          </button>
+          <div class="acc__panel" id="a3"><div><p data-i18n="faq.a3">Met een aanvullende verzekering vrijwel altijd.</p></div></div>
+        </div>
+        <div class="acc">
+          <button class="acc__btn" type="button" data-acc-btn aria-expanded="false" aria-controls="a4">
+            <span data-i18n="faq.q4">Hoe lang duurt een behandeling?</span>
+            <span class="acc__icon" aria-hidden="true"></span>
+          </button>
+          <div class="acc__panel" id="a4"><div><p data-i18n="faq.a4">De intake duurt 45 minuten.</p></div></div>
+        </div>
+        <div class="acc">
+          <button class="acc__btn" type="button" data-acc-btn aria-expanded="false" aria-controls="a5">
+            <span data-i18n="faq.q5">Wat neem ik mee naar de eerste afspraak?</span>
+            <span class="acc__icon" aria-hidden="true"></span>
+          </button>
+          <div class="acc__panel" id="a5"><div><p data-i18n="faq.a5">Uw identiteitsbewijs en verzekeringsgegevens.</p></div></div>
+        </div>
+        <div class="acc">
+          <button class="acc__btn" type="button" data-acc-btn aria-expanded="false" aria-controls="a6">
+            <span data-i18n="faq.q6">Kan ik 's avonds of in het weekend terecht?</span>
+            <span class="acc__icon" aria-hidden="true"></span>
+          </button>
+          <div class="acc__panel" id="a6"><div><p data-i18n="faq.a6">Ja, op dinsdag en donderdag tot 21:00 uur.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CTA ===================== -->
+  <section class="section--tight">
+    <div class="container">
+      <div class="cta-band reveal">
+        <div class="cta-band__inner">
+          <div class="stack-sm">
+            <span class="eyebrow" data-i18n="cta.eyebrow">Klaar om te beginnen</span>
+            <h2 class="h2" data-i18n="cta.title">Zet vandaag de eerste stap naar herstel</h2>
+            <p class="lead" data-i18n="cta.text">Plan een intake van 45 minuten.</p>
+          </div>
+          <div class="btn-group">
+            <a class="btn btn--light" href="contact.html" data-i18n="cta.primary">Afspraak maken</a>
+            <a class="btn btn--outline-light" href="tel:+31201234567" data-i18n="cta.secondary">Bel +31 20 123 4567</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="stack">
+        <a class="brand" href="index.html">
+          <svg class="brand__mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+            <circle cx="20" cy="20" r="18.5" stroke="currentColor" stroke-width="1.4" opacity=".35"/>
+            <g stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+              <path d="M15 11v18"/><path d="M15 20c6 0 9-3 9-6.5"/><path d="M15 20c6 0 11 3.5 11 9"/>
+            </g>
+          </svg>
+          <span class="brand__text">
+            <span class="brand__name">Kern Fysiotherapie</span>
+            <span class="brand__sub" data-i18n="brand.sub">Fysiotherapie Amsterdam</span>
+          </span>
+        </a>
+        <p class="small" style="color:var(--on-dark-2);max-width:38ch" data-i18n="footer.about">Een kleine praktijk met grote aandacht.</p>
+        <div class="social">
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h-2.5A4.5 4.5 0 0 0 8 7.5V10H5.5v4H8v7h4v-7h3l.5-4H12V7.5A.5.5 0 0 1 12.5 7H15z"/></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-13h4v1.5A6 6 0 0 1 16 8z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+        </div>
+      </div>
+
+      <nav data-i18n-aria-label="footer.navTitle" aria-label="Navigatie">
+        <h2 class="footer__title" data-i18n="footer.navTitle">Navigatie</h2>
+        <ul class="footer__list">
+          <li><a href="index.html"    data-i18n="nav.home">Home</a></li>
+          <li><a href="services.html" data-i18n="nav.services">Behandelingen</a></li>
+          <li><a href="about.html"    data-i18n="nav.about">Over ons</a></li>
+          <li><a href="rates.html"    data-i18n="nav.rates">Tarieven</a></li>
+          <li><a href="contact.html"  data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div>
+        <h2 class="footer__title" data-i18n="footer.contactTitle">Contact</h2>
+        <ul class="footer__list">
+          <li>Prinsengracht 412<br>1016 JC Amsterdam</li>
+          <li><a href="tel:+31201234567">+31 20 123 4567</a></li>
+          <li><a href="mailto:info@kernfysio.nl">info@kernfysio.nl</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2 class="footer__title" data-i18n="footer.hoursTitle">Openingstijden</h2>
+        <ul class="hours">
+          <li><span data-i18n="footer.hours.mon">Ma — Do</span><span>07:30 — 21:00</span></li>
+          <li><span data-i18n="footer.hours.fri">Vrijdag</span><span>07:30 — 18:00</span></li>
+          <li><span data-i18n="footer.hours.sat">Zaterdag</span><span>08:00 — 13:00</span></li>
+          <li><span data-i18n="footer.hours.sun">Zondag</span><span data-i18n="footer.hours.closed">Gesloten</span></li>
+        </ul>
+        <p class="small" style="color:var(--on-dark-2);margin-top:1rem" data-i18n="footer.hoursNote">Avondafspraken op dinsdag en donderdag tot 21:00.</p>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <span data-i18n="footer.rights">© 2026 Kern Fysiotherapie. Alle rechten voorbehouden.</span>
+      <span data-i18n="footer.reg">KvK 87654321 · AGB 04-123456</span>
+      <div class="footer__legal">
+        <a href="#" data-i18n="footer.privacy">Privacyverklaring</a>
+        <a href="#" data-i18n="footer.terms">Algemene voorwaarden</a>
+        <a href="#" data-i18n="footer.cookies">Toegankelijkheid</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/lang/nl.js"></script>
+<script src="assets/js/lang/en.js"></script>
+<script src="assets/js/lang/es.js"></script>
+<script src="assets/js/lang/ko.js"></script>
+<script src="assets/js/lang/zh.js"></script>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
